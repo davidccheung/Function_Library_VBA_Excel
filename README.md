@@ -3,4 +3,4 @@
 
 ## Contents
 
-- [`Ride_Plan_App/`](Ride_Plan_App/): **Ride Planner & Log**, an iPhone web app for planning and logging reserved Lyft/Uber rides
+- **Ride Planner & Log**, an iPhone web app for planning and logging reserved Lyft/Uber rides, has moved to its own repository: [davidccheung/Ride_Plan_App](https://github.com/davidccheung/Ride_Plan_App).
