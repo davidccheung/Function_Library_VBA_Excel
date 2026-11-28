@@ -12,7 +12,7 @@ Private mFailures As Long
 Public Function RunAllRideTests() As Boolean
     mPassed = 0: mFailures = 0
     Debug.Print String(60, "-")
-    Debug.Print "Rider App tests  " & Format$(Now, "yyyy-mm-dd hh:nn:ss")
+    Debug.Print "Ride Plan App tests  " & Format$(Now, "yyyy-mm-dd hh:nn:ss")
 
     Test_Haversine
     Test_Bearing

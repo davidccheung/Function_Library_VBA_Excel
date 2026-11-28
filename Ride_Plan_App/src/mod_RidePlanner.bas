@@ -1,7 +1,7 @@
 Attribute VB_Name = "mod_RidePlanner"
 '==============================================================================
 ' mod_RidePlanner
-' Workbook macros for Rider App.
+' Workbook macros for Ride Plan App.
 '
 '   SetupRiderWorkbook  - creates the Settings, Route, Legs, RideLog and Stats
 '                         sheets (safe to re-run; existing data is kept)
@@ -85,8 +85,8 @@ Public Sub SetupRiderWorkbook()
 
     EnsureSheet SH_STATS
 
-    MsgBox "Rider App is ready. Add waypoints on '" & SH_ROUTE & "' (or run LoadSampleRoute), " & _
-           "then run PlanRoute.", vbInformation, "Rider App"
+    MsgBox "Ride Plan App is ready. Add waypoints on '" & SH_ROUTE & "' (or run LoadSampleRoute), " & _
+           "then run PlanRoute.", vbInformation, "Ride Plan App"
 End Sub
 
 Public Sub LoadSampleRoute()
@@ -125,7 +125,7 @@ Public Sub PlanRoute()
     Set wsR = EnsureSheet(SH_ROUTE)
     n = LastRow(wsR, RT_NAME)
     If n < 3 Then
-        MsgBox "Add at least two waypoints on '" & SH_ROUTE & "' first.", vbExclamation, "Rider App"
+        MsgBox "Add at least two waypoints on '" & SH_ROUTE & "' first.", vbExclamation, "Ride Plan App"
         Exit Sub
     End If
     If Not ValidateRoute(wsR, n) Then Exit Sub
@@ -241,7 +241,7 @@ Private Function ValidateRoute(ByVal ws As Worksheet, ByVal n As Long) As Boolea
         End If
     Next i
     If Not ok Then MsgBox "Some waypoints have missing or out-of-range coordinates (highlighted).", _
-                          vbExclamation, "Rider App"
+                          vbExclamation, "Ride Plan App"
     ValidateRoute = ok
 End Function
 
@@ -259,7 +259,7 @@ Public Sub LogPlannedRide()
     Set wsL = EnsureSheet(SH_LEGS)
     lastLeg = LastRow(wsL, 1)
     If lastLeg <= LG_HEADER_ROW Then
-        MsgBox "Nothing to log - run PlanRoute first.", vbExclamation, "Rider App"
+        MsgBox "Nothing to log - run PlanRoute first.", vbExclamation, "Ride Plan App"
         Exit Sub
     End If
 
@@ -275,7 +275,7 @@ Public Sub LogPlannedRide()
         actMin = ParseDuration(answer)
         If Err.Number <> 0 Then
             On Error GoTo 0
-            MsgBox "Couldn't read '" & answer & "' as a time. Use h:mm, e.g. 1:45.", vbExclamation, "Rider App"
+            MsgBox "Couldn't read '" & answer & "' as a time. Use h:mm, e.g. 1:45.", vbExclamation, "Ride Plan App"
             Exit Sub
         End If
         On Error GoTo 0

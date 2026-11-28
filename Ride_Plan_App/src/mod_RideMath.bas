@@ -1,7 +1,7 @@
 Attribute VB_Name = "mod_RideMath"
 '==============================================================================
 ' mod_RideMath
-' Pure calculation functions for Rider App. No worksheet access here, so every
+' Pure calculation functions for Ride Plan App. No worksheet access here, so every
 ' function can be unit tested from mod_RideMathTest and reused from any macro.
 '
 ' Units: distances in km, elevations in metres, speeds in km/h, time in minutes.
