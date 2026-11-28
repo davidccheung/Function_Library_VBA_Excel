@@ -3,4 +3,4 @@
 
 ## Contents
 
-- [`Ride_Plan_App/`](Ride_Plan_App/): **Ride Plan App**, an iPhone app (Swift/SwiftUI) for planning and logging Lyft/Uber reserved rides (work in progress)
+- [`Ride_Plan_App/`](Ride_Plan_App/): **Ride Planner & Log**, an iPhone web app for planning and logging reserved Lyft/Uber rides
