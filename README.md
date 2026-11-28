@@ -3,4 +3,4 @@
 
 ## Contents
 
-- [`Ride_Plan_App/`](Ride_Plan_App/): **Ride Plan App**, an Excel ride planner (route legs, timing, calories, ride log and stats)
+- [`Ride_Plan_App/`](Ride_Plan_App/): **Ride Plan App**, an iPhone app (Swift/SwiftUI) for planning and logging Lyft/Uber reserved rides (work in progress)
